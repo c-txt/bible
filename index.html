@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <link rel="stylesheet" type="text/css" href="/bible/spinner.css" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+        <link href="/bible/_app/immutable/entry/start.qMqC2td4.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/C4cxk58s.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/DO7bofFq.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/entry/app.Dfcftlas.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/PPVm8Dsz.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/DsnmJJEf.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/CKR0YcVs.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/CfA5iAD_.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/LFCpD2mH.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/nodes/0.D1EP56rW.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/CBx8XRBO.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/CcttFA-2.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/DVtuKTr-.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/D8qak1zW.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/09yM72zG.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/BS9kCOgC.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/DpR__Bfl.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/hq3MfDu8.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/DVzHoOSr.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/CfgVgs54.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/ChUzXaWw.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/CsYQTysp.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/CQMHlS46.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/2ipz0EWJ.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/PR-PN4tg.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/B7IvEyOA.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/EgJd3ViG.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/HqoGt4Uy.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/B06Q3MLF.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/BNRTinfE.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/CFouTpQ6.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/CGLq-6Kl.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/SDxlGLV_.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/w4MI5Pfu.js" rel="modulepreload">
+		<link href="/bible/_app/immutable/chunks/SkO-dx4L.js" rel="modulepreload">
+		
+		<link href="/bible/_app/immutable/assets/Slider.BlwRGevR.css" rel="stylesheet">
+		<link href="/bible/_app/immutable/assets/TextAppearanceSelector.C8MoyrvZ.css" rel="stylesheet">
+		<link href="/bible/_app/immutable/assets/0.t5FllZUA.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <span class="spin" id="loading-spinner"></span>
+        <div>
+			<script>
+				{
+					__sveltekit_5t22c5 = {
+						base: new URL('.', location).pathname.slice(0, -1),
+						assets: "/bible"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("/bible/_app/immutable/entry/start.qMqC2td4.js"),
+						import("/bible/_app/immutable/entry/app.Dfcftlas.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element);
+					});
+
+					if ('serviceWorker' in navigator) {
+						const script_url = '/bible/service-worker.js';
+						const policy = globalThis?.window?.trustedTypes?.createPolicy(
+							'sveltekit-trusted-url',
+							{ createScriptURL(url) { return url; } }
+						);
+						const sanitised = policy?.createScriptURL(script_url) ?? script_url;
+						addEventListener('load', function () {
+							navigator.serviceWorker.register(sanitised, {"scope":"/bible/"});
+						});
+					}
+				}
+			</script>
+		</div>
+    </body>
+</html>
